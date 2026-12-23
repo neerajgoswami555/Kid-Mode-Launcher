@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Kid Mode Launcher</string>
+
+    <string name="kid_mode">Kid mode</string>
+    <string name="kid_mode_choose">Tap to choose apps</string>
+    <plurals name="kid_mode_apps">
+        <item quantity="one">%1$d app allowed</item>
+        <item quantity="other">%1$d apps allowed</item>
+    </plurals>
+    <string name="start">Start</string>
+    <string name="search_apps">Search apps</string>
+    <string name="no_apps_found">No apps found</string>
+    <string name="app_open_failed">This app can\'t be opened</string>
+    <string name="default_home_message">Set this as your home app. Otherwise the Home button takes your child out of kid mode.</string>
+    <string name="default_home_button">Set as home app</string>
+
+    <string name="kid_morning">Good morning!</string>
+    <string name="kid_afternoon">Good afternoon!</string>
+    <string name="kid_evening">Good evening!</string>
+    <string name="kid_no_apps">No apps here yet.\nAsk a parent to add some.</string>
+    <string name="parent_button">Parent</string>
+
+    <string name="setup_title">Choose apps for your child</string>
+    <string name="setup_hint">Only these apps appear in kid mode. Android Settings is left out because it can turn this launcher off.</string>
+    <string name="change_pin">Change PIN</string>
+    <string name="done">Done</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="pin_create">Create a parent PIN</string>
+    <string name="pin_repeat">Enter the PIN again</string>
+    <string name="pin_create_hint">You need this PIN to leave kid mode. It can\'t be recovered, so remember it.</string>
+    <string name="pin_mismatch">The PINs didn\'t match. Start again.</string>
+    <string name="pin_exit">Enter PIN to leave kid mode</string>
+    <string name="pin_current">Enter your current PIN</string>
+    <string name="pin_wrong">Wrong PIN. Try again.</string>
+    <string name="pin_locked">Too many wrong tries. Wait %1$d seconds.</string>
+    <string name="pin_delete">Delete</string>
+    <string name="pin_progress">%1$d of %2$d digits entered</string>
+</resources>
